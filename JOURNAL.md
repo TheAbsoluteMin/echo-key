@@ -621,3 +621,91 @@ I began to import my screenshots and images for the PCB and schematics for EchoK
 **Total time spent: 1.9 hours**
 
 ---
+
+# Log 14: 11.25.2026 - CAD Case!
+
+Timelapse <a href="https://lapse.hackclub.com/timelapse/rvWhTy8MaKRQ">link</a>.
+
+Today, I started working on my CAD case! To begin, I imported the STEP file of my PCB.
+
+<img width="1810" height="1043" alt="image" src="https://github.com/user-attachments/assets/5929e896-462b-44a8-8cb1-7e6ed7f0257c" />
+<img width="1810" height="1042" alt="image" src="https://github.com/user-attachments/assets/1255f7d6-a7cf-466c-b7a4-ea94cecdab24" />
+
+As I edited in context of the PCB, I used the PCB border to create the bottom side of my case. I then removed a tiny ledge for the USB-A connector.
+
+<img width="1811" height="1042" alt="image" src="https://github.com/user-attachments/assets/41f75dd3-bb4e-4c7e-8dd2-bfff186962cc" />
+
+In order to make the case walls, I tried to create sketches for each edge, but that took too long.
+
+<img width="1813" height="1040" alt="image" src="https://github.com/user-attachments/assets/6596cca7-56c4-4405-af2f-349669f1bd2f" />
+
+So, I decided to simply create a large box over the PCB and then use its border to extrude remove the outline to get a perfect fit for the case walls.
+
+<img width="1811" height="1042" alt="image" src="https://github.com/user-attachments/assets/a4910ef1-fa84-45d9-92cf-5f36ec928737" />
+<img width="1810" height="1052" alt="image" src="https://github.com/user-attachments/assets/a965f38c-bf35-47c2-b56a-f33488b4c3bc" />
+
+I then extruded the top layer for my case.
+
+<img width="1811" height="1048" alt="image" src="https://github.com/user-attachments/assets/cc0af7d0-6017-47e8-adf6-a8ae6aeb381a" />
+
+Now, I needed to adapt the top layer of my case so that users could easily press the buttons. I was going to create dedicated buttons and holes in the top case, but that would have added extra Z height. Instead, I decided that the top case could feature a built-in button!
+
+<img width="1807" height="1048" alt="image" src="https://github.com/user-attachments/assets/c3f9a5da-3159-46e6-9b87-f39ea5bb1668" />
+
+To do this, I made a big box, which I would combine with the top case.
+
+<img width="1811" height="1056" alt="image" src="https://github.com/user-attachments/assets/68326054-9c9b-49e4-8beb-5aed30da3890" />
+
+With some extrusions and removes, I created three gaps in the top case.
+
+<img width="1810" height="1040" alt="image" src="https://github.com/user-attachments/assets/187884a3-1afd-4ae6-9751-70b8c300885e" />
+
+Now, I had a built-in button flap.
+
+<img width="1815" height="1038" alt="image" src="https://github.com/user-attachments/assets/e2d8a2b1-d03f-48ed-ad1c-27874db9ca72" />
+
+For the button to easily press, I added button pads.
+
+<img width="1815" height="1047" alt="image" src="https://github.com/user-attachments/assets/bbe8154a-ab37-4476-8e31-f1e82226febd" />
+
+However, since the button was on a 1 mm thick hinge, I didn't think it would easily bend without snapping, so I decided to use use a cylinder to cut a little into the hinge for more flexibility.
+
+<img width="1811" height="1043" alt="image" src="https://github.com/user-attachments/assets/2323421d-cd14-41b9-9c71-f889e16b641a" />
+<img width="1808" height="1047" alt="image" src="https://github.com/user-attachments/assets/2c17c41a-6917-4c09-b87f-f653bbd0adcb" />
+<img width="1821" height="1048" alt="image" src="https://github.com/user-attachments/assets/bd37d192-d62c-4432-b975-5e45b60d0c2e" />
+
+After that, I quickly made interlocking tabs so that the top and bottom cases could snap on together without taking up too much space.
+
+<img width="1812" height="1051" alt="image" src="https://github.com/user-attachments/assets/0020f667-ed7c-4e86-8ae8-5760995669e5" />
+
+I realized that having a single button flap on the top case was misleading since there were actually two buttons. Thus, I decided to add indented markers.
+
+<img width="1808" height="1047" alt="image" src="https://github.com/user-attachments/assets/16d95c78-6e4b-486d-b17a-d83188392fc6" />
+
+The microphone also needed holes on the bottom of the case for sound to pass through, so I created grills.
+
+<img width="1815" height="1048" alt="image" src="https://github.com/user-attachments/assets/6300025c-4233-4165-98d8-501ca9f22b95" />
+
+While I planned to create grills throughout the entire bottom case, it did not look appealing, so I included it only for a small section.
+
+<img width="1810" height="1046" alt="image" src="https://github.com/user-attachments/assets/0f9eccc1-d5ec-4383-9cfc-bc9560cd16d6" />
+
+I wanted to add text labels for the individual buttons, but the text function was difficult to use.
+
+<img width="1817" height="1048" alt="image" src="https://github.com/user-attachments/assets/1524a6da-49e1-4ada-945c-437e9bc798ec" />
+
+Moreover, it most likely would not print well as the size of my dongle was already small (around 18 mm x 30 mm). Thus, I switched to shape indicators!
+
+<img width="1808" height="1045" alt="image" src="https://github.com/user-attachments/assets/73de0409-6663-4018-884a-2cff4a5ce1e1" />
+
+Finally, I was finished with the CAD case! I began to include images inside my README.md file.
+
+<img width="1812" height="1038" alt="image" src="https://github.com/user-attachments/assets/41566124-bd24-4df2-81b6-ebbcfc50fa15" />
+
+I then exported the 3D model files into my GitHub repository.
+
+<img width="1805" height="1048" alt="image" src="https://github.com/user-attachments/assets/cf5fcd24-a943-42aa-bd0c-3bdf17c12c4b" />
+
+**Total time spent: 4 hours**
+
+---

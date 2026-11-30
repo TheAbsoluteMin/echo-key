@@ -709,3 +709,63 @@ I then exported the 3D model files into my GitHub repository.
 **Total time spent: 4 hours**
 
 ---
+
+# Log 15: 11.26.2026 - GitHub Work + Fabrication Preparation
+
+Timelapse <a href="https://lapse.hackclub.com/timelapse/lYa3U-3EV9-8">link</a>.
+
+Today, I continued working on my GitHub repository. I went to LCSC to extract my BOM and pricing data.
+
+<img width="1822" height="1042" alt="image" src="https://github.com/user-attachments/assets/318ebede-4f28-4636-918f-ebbec11811e7" />
+
+The site gave me a spreadsheet, but I still needed to edit it to clean up the information.
+
+<img width="1815" height="1040" alt="image" src="https://github.com/user-attachments/assets/f9c6049f-347f-488d-a0f5-c70c0eff82ea" />
+
+After that, I put the table into my README.md file.
+
+<img width="1811" height="1042" alt="image" src="https://github.com/user-attachments/assets/607cd9a0-fb01-443e-9ee1-6c83ca69a1d7" />
+
+Unfortunately, it did not transfer the links, so I had to go in and manually input them from LCSC.
+
+<img width="1805" height="1047" alt="image" src="https://github.com/user-attachments/assets/2fa2dad2-74e2-4209-95f9-74708528fcfc" />
+
+Then, I began working on the introduction and features sections for EchoKey.
+
+<img width="1821" height="1040" alt="image" src="https://github.com/user-attachments/assets/effcdfb4-fa2a-4a6a-ad82-2d5c3e335118" />
+
+Now, I needed to check the pricing for fabricating my project. I headed to the JLCPCB quote page to upload my Gerber files.
+
+<img width="1815" height="1050" alt="image" src="https://github.com/user-attachments/assets/0a196061-a6d2-4156-96c7-91873dd2127c" />
+<img width="1808" height="1050" alt="image" src="https://github.com/user-attachments/assets/93b68f5a-e88c-4b16-9207-655057f80c96" />
+
+I also made sure that the layer stackup was correctly configured for my 4 layered board.
+
+<img width="1815" height="1051" alt="image" src="https://github.com/user-attachments/assets/5e530020-5e1c-4ff6-b3e2-aab3850fb27b" />
+
+When I got to the component placement page, all the components except one were in the right place. It was a little shocking to see how far off the microphone was.
+
+<img width="1815" height="1036" alt="image" src="https://github.com/user-attachments/assets/c0fc71a7-91d2-4892-83fc-41a8ff67b8cc" />
+<img width="1811" height="1055" alt="image" src="https://github.com/user-attachments/assets/7e26a68a-cbf0-49e5-b17c-0d5be6e6eb44" />
+
+It was quite difficult to figure out where the microphone belonged exactly since the pads underneath needed to align correctly. The placement was especially sensitive since the microphone needed a 0.5 mm diameter hole in a precise location in the PCB. If the microphone's hole was misaligned, the recording quality might be heavily affected.
+
+<img width="1811" height="1046" alt="image" src="https://github.com/user-attachments/assets/f1bfad47-d095-4e84-b6a6-e37e16ccf4bb" />
+
+I had intentionally chosen basic parts to minimize costs, but in the end, the PCB and PCBA still cost over a hundred dollars!
+
+<img width="1811" height="1043" alt="image" src="https://github.com/user-attachments/assets/d4107f92-a63d-454f-bdb1-ab08c5a6706c" />
+
+Even more concerning was that the 2D and 3D preview both did not show the microphone hole on the PCB!!! There had to be a hole drilled there, and I was wondering what went wrong. I checked the Gerber files with JLCDFM.
+
+<img width="1812" height="1038" alt="image" src="https://github.com/user-attachments/assets/217ad4e4-826a-47f3-86fa-26c674c5f102" />
+
+Interestingly, the Gerber view proved that there were instructions for a hole to be drilled for the microphone!
+
+<img width="1817" height="1045" alt="image" src="https://github.com/user-attachments/assets/e4e4d6c3-57ab-42c0-a6ea-080fb8fdf654" />
+
+Thus, I concluded that it must have been an error with the 2D/3D preview rendering system, so is still fine to print.
+
+**Total time spent: 2.6 hours**
+
+---

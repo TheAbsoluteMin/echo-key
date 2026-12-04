@@ -769,3 +769,42 @@ Thus, I concluded that it must have been an error with the 2D/3D preview renderi
 **Total time spent: 2.6 hours**
 
 ---
+
+# Log 16: 11.27.2026 - Firmware!
+
+Time tracked with Hackatime.
+
+Today, I began working on the firmware for EchoKey. I had originally planned to manually train a model for voice recognition, but with some extra research, I realized that Espressif already developed ESP-SR, which is its own official voice recognition framework. Thus, I wanted to test that out first.
+
+<img width="1892" height="1023" alt="image" src="https://github.com/user-attachments/assets/b7427331-da31-4b87-a7e8-a370cb7ccf69" />
+
+I had originally wanted the dongle to continuously listen for any voice command and then check every single coded command in order to find the right one to execute. However, that would have used up a lot of processing power especially when the dongle was idle. ESP-SR had neat features like WakeNet, which wakes the device when it hears a certain word or phrase. This saves a lot of power as EchoKey is now only listening to one thing when idle. Accordingly, I set up the WakeNet framework in my main firmware.
+
+<img width="1028" height="107" alt="image" src="https://github.com/user-attachments/assets/1446783d-470d-4d4a-8305-a0bf91af90f3" />
+
+However, after EchoKey hears the wake word, I needed it to then listen for the specific voice command. In order to do this, I could use ESP-SR's MultiNet framework to recognize commands (up to 200)! Yet, since the MCU I'm using has limited specs (4 MB of Flash and 2 MB of PSRAM), it cannot easily hold both models. Thus, I needed to use a smaller version of the MultiNet model, specifically the 8 bit quantization version. I configured this setting in the sdkconfig.defaults file.
+
+<img width="1441" height="27" alt="image" src="https://github.com/user-attachments/assets/659ad833-4b21-465f-99e6-c23de3d672a8" />
+
+With that, I configured EchoKey to use WakeNet9, which listens for the wake command "Hi, ESP."
+
+<img width="1447" height="27" alt="image" src="https://github.com/user-attachments/assets/294eb225-ff87-4d61-84bf-b092a51643dc" />
+
+In order to make sure that my dongle could communicate with the host device via the USB-A, I had to set it up. I decided to enable the TinyUSB stack for HID functionality as well, so I could send macros.
+
+<img width="1445" height="28" alt="image" src="https://github.com/user-attachments/assets/5f785a12-f56d-49a2-af8d-23a3b4236069" />
+
+A neat thing about ESP-SR is that I could simply add more voice commands with only a few extra lines of code. You literally just add the voice command it should listen for and then use an if-else-then framework so the dongle can decide what macros to send.
+
+<img width="1436" height="127" alt="image" src="https://github.com/user-attachments/assets/94388f18-d473-4c86-8fe7-4b154db16a19" />
+<img width="1443" height="231" alt="image" src="https://github.com/user-attachments/assets/0f117e2d-7f9f-4e0d-a5cd-85ebc7e3d838" />
+
+I included two different types of outputs for the dongle: macro keys and text. This is useful because it opens up the possibility for credential logins for sites and other automated texts along side useful macros.
+
+<img width="1435" height="532" alt="image" src="https://github.com/user-attachments/assets/dcf7d027-ab88-4b0f-9b9b-3efcbfaafa7f" />
+
+I can't wait to begin fabricating EchoKey!
+
+**Total time spent: 2.3 hours**
+
+---
